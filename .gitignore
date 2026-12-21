@@ -1,0 +1,16 @@
+﻿.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.env
+data/cache/
+data/train/
+data/val/
+data/test/
+*.zip
+app_backup.py
+app_before_cleanup.py
+results/test/
+results/val/

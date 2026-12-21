@@ -1,0 +1,8 @@
+{
+    "min_normalized_area": 0.002207925,
+    "max_normalized_area": 0.19670239386697863,
+    "min_circularity": 0.5093009423046131,
+    "image_size": 800,
+    "block_size": 101,
+    "threshold_c": 5
+}
