@@ -14,3 +14,29 @@ app_backup.py
 app_before_cleanup.py
 results/test/
 results/val/
+
+# Local backups and generated images
+app_backup.py
+app_v2_backup.py
+app_before_*.py
+finalize_app.py
+upgrade_ui.py
+fix_upgrade.py
+data/robustness/
+results/robustness/
+results/svm_test/
+__pycache__/
+
+# Versions intermediaires
+app_simple.py
+app_coinvision_v3.py
+app_before*.py
+app_backup.py
+app_v2_backup.py
+smart_auto.py
+smart_auto_v2.py
+models/smart_auto.json
+models/smart_auto_v2.json
+upgrade_ui.py
+fix_upgrade.py
+finalize_app.py

@@ -191,3 +191,67 @@ des performances et export des detections.
 EMSI Rabat
 Module : Computer Vision
 Annee universitaire : 2026-2027
+
+## Final model improvements
+
+CoinVision implements classical computer vision
+combined with supervised machine learning.
+
+### Final architecture
+
+Image acquisition
+-> Grayscale and Gaussian filtering
+-> Adaptive thresholding and morphology
+-> Watershed and Hough Circles
+-> Geometric filtering and fusion
+-> HOG and LBP feature extraction
+-> SVM classification
+-> Optional multi-pass recovery
+-> Object localization and counting
+
+### Experimental results
+
+| Method | Precision | Recall | F1-score | MAE |
+|---|---:|---:|---:|---:|
+| Watershed | 78.13% | 89.29% | 83.33% | 1.571 |
+| Hough | 95.10% | 86.61% | 90.65% | 1.286 |
+| Hybrid | 77.46% | 98.21% | 86.61% | 2.143 |
+| Hybrid Optimized | 88.00% | 98.21% | 92.83% | 1.071 |
+| Hybrid SVM | 99.09% | 97.32% | 98.20% | 0.286 |
+| Smart Auto V1 | 94.87% | 99.11% | 96.94% | 0.357 |
+| Smart Auto V2 | 98.23% | 99.11% | 98.67% | 0.214 |
+
+### SVM training
+
+- 1183 training samples
+- 1009 positive samples
+- 174 negative samples
+- 1781 features
+- RBF kernel
+- C = 1
+- Decision threshold = -0.2
+
+### Application
+
+Run:
+
+```bash
+python -m streamlit run app.py
+```
+
+Hybrid SVM is the default fast mode.
+Smart Auto V2 is available for deeper analysis.
+
+### Limitations
+
+The historical test set contains 14 images and
+112 annotated coins. It was examined during
+development, so these results are exploratory.
+
+The synthetic negative validation set contains
+24 images. External real-world validation is
+still required.
+
+Smart Auto V2 has a measured mean processing
+time of approximately 11.14 seconds.
+

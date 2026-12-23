@@ -1,0 +1,241 @@
+Image,Category,Method,Actual,Predicted,FP,False_alarm,All_methods_time_ms
+circles_00.png,circles,Watershed,0,4,4,1,2022.3340999800712
+circles_00.png,circles,Hough,0,1,1,1,2022.3340999800712
+circles_00.png,circles,Hybrid,0,4,4,1,2022.3340999800712
+circles_00.png,circles,Hybrid Optimized,0,2,2,1,2022.3340999800712
+circles_01.png,circles,Watershed,0,4,4,1,191.30780000705272
+circles_01.png,circles,Hough,0,1,1,1,191.30780000705272
+circles_01.png,circles,Hybrid,0,4,4,1,191.30780000705272
+circles_01.png,circles,Hybrid Optimized,0,4,4,1,191.30780000705272
+circles_02.png,circles,Watershed,0,3,3,1,128.30350000876933
+circles_02.png,circles,Hough,0,1,1,1,128.30350000876933
+circles_02.png,circles,Hybrid,0,4,4,1,128.30350000876933
+circles_02.png,circles,Hybrid Optimized,0,3,3,1,128.30350000876933
+circles_03.png,circles,Watershed,0,4,4,1,123.33370000123978
+circles_03.png,circles,Hough,0,2,2,1,123.33370000123978
+circles_03.png,circles,Hybrid,0,4,4,1,123.33370000123978
+circles_03.png,circles,Hybrid Optimized,0,4,4,1,123.33370000123978
+circles_04.png,circles,Watershed,0,4,4,1,128.47260001581162
+circles_04.png,circles,Hough,0,1,1,1,128.47260001581162
+circles_04.png,circles,Hybrid,0,4,4,1,128.47260001581162
+circles_04.png,circles,Hybrid Optimized,0,4,4,1,128.47260001581162
+circles_05.png,circles,Watershed,0,4,4,1,172.52329998882487
+circles_05.png,circles,Hough,0,1,1,1,172.52329998882487
+circles_05.png,circles,Hybrid,0,4,4,1,172.52329998882487
+circles_05.png,circles,Hybrid Optimized,0,4,4,1,172.52329998882487
+circles_06.png,circles,Watershed,0,4,4,1,141.7888999567367
+circles_06.png,circles,Hough,0,1,1,1,141.7888999567367
+circles_06.png,circles,Hybrid,0,5,5,1,141.7888999567367
+circles_06.png,circles,Hybrid Optimized,0,4,4,1,141.7888999567367
+circles_07.png,circles,Watershed,0,4,4,1,211.10480005154386
+circles_07.png,circles,Hough,0,2,2,1,211.10480005154386
+circles_07.png,circles,Hybrid,0,4,4,1,211.10480005154386
+circles_07.png,circles,Hybrid Optimized,0,4,4,1,211.10480005154386
+circles_08.png,circles,Watershed,0,4,4,1,185.18809997476637
+circles_08.png,circles,Hough,0,1,1,1,185.18809997476637
+circles_08.png,circles,Hybrid,0,4,4,1,185.18809997476637
+circles_08.png,circles,Hybrid Optimized,0,4,4,1,185.18809997476637
+circles_09.png,circles,Watershed,0,4,4,1,138.6248999624513
+circles_09.png,circles,Hough,0,2,2,1,138.6248999624513
+circles_09.png,circles,Hybrid,0,4,4,1,138.6248999624513
+circles_09.png,circles,Hybrid Optimized,0,4,4,1,138.6248999624513
+noise_00.png,noise,Watershed,0,0,0,0,165.5340000288561
+noise_00.png,noise,Hough,0,0,0,0,165.5340000288561
+noise_00.png,noise,Hybrid,0,0,0,0,165.5340000288561
+noise_00.png,noise,Hybrid Optimized,0,0,0,0,165.5340000288561
+noise_01.png,noise,Watershed,0,0,0,0,131.45099999383092
+noise_01.png,noise,Hough,0,0,0,0,131.45099999383092
+noise_01.png,noise,Hybrid,0,0,0,0,131.45099999383092
+noise_01.png,noise,Hybrid Optimized,0,0,0,0,131.45099999383092
+noise_02.png,noise,Watershed,0,0,0,0,167.8982000448741
+noise_02.png,noise,Hough,0,0,0,0,167.8982000448741
+noise_02.png,noise,Hybrid,0,0,0,0,167.8982000448741
+noise_02.png,noise,Hybrid Optimized,0,0,0,0,167.8982000448741
+noise_03.png,noise,Watershed,0,0,0,0,242.2600999707356
+noise_03.png,noise,Hough,0,0,0,0,242.2600999707356
+noise_03.png,noise,Hybrid,0,0,0,0,242.2600999707356
+noise_03.png,noise,Hybrid Optimized,0,0,0,0,242.2600999707356
+noise_04.png,noise,Watershed,0,0,0,0,243.72940004104748
+noise_04.png,noise,Hough,0,0,0,0,243.72940004104748
+noise_04.png,noise,Hybrid,0,0,0,0,243.72940004104748
+noise_04.png,noise,Hybrid Optimized,0,0,0,0,243.72940004104748
+noise_05.png,noise,Watershed,0,1,1,1,287.6144999754615
+noise_05.png,noise,Hough,0,0,0,0,287.6144999754615
+noise_05.png,noise,Hybrid,0,1,1,1,287.6144999754615
+noise_05.png,noise,Hybrid Optimized,0,1,1,1,287.6144999754615
+noise_06.png,noise,Watershed,0,2,2,1,272.9457999812439
+noise_06.png,noise,Hough,0,0,0,0,272.9457999812439
+noise_06.png,noise,Hybrid,0,2,2,1,272.9457999812439
+noise_06.png,noise,Hybrid Optimized,0,2,2,1,272.9457999812439
+noise_07.png,noise,Watershed,0,0,0,0,259.33179998537526
+noise_07.png,noise,Hough,0,0,0,0,259.33179998537526
+noise_07.png,noise,Hybrid,0,0,0,0,259.33179998537526
+noise_07.png,noise,Hybrid Optimized,0,0,0,0,259.33179998537526
+noise_08.png,noise,Watershed,0,0,0,0,285.9131000004709
+noise_08.png,noise,Hough,0,0,0,0,285.9131000004709
+noise_08.png,noise,Hybrid,0,0,0,0,285.9131000004709
+noise_08.png,noise,Hybrid Optimized,0,0,0,0,285.9131000004709
+noise_09.png,noise,Watershed,0,0,0,0,313.2509000133723
+noise_09.png,noise,Hough,0,0,0,0,313.2509000133723
+noise_09.png,noise,Hybrid,0,0,0,0,313.2509000133723
+noise_09.png,noise,Hybrid Optimized,0,0,0,0,313.2509000133723
+rectangles_00.png,rectangles,Watershed,0,2,2,1,124.86159999389201
+rectangles_00.png,rectangles,Hough,0,0,0,0,124.86159999389201
+rectangles_00.png,rectangles,Hybrid,0,2,2,1,124.86159999389201
+rectangles_00.png,rectangles,Hybrid Optimized,0,2,2,1,124.86159999389201
+rectangles_01.png,rectangles,Watershed,0,3,3,1,140.40999999269843
+rectangles_01.png,rectangles,Hough,0,0,0,0,140.40999999269843
+rectangles_01.png,rectangles,Hybrid,0,3,3,1,140.40999999269843
+rectangles_01.png,rectangles,Hybrid Optimized,0,3,3,1,140.40999999269843
+rectangles_02.png,rectangles,Watershed,0,3,3,1,146.53839997481555
+rectangles_02.png,rectangles,Hough,0,0,0,0,146.53839997481555
+rectangles_02.png,rectangles,Hybrid,0,3,3,1,146.53839997481555
+rectangles_02.png,rectangles,Hybrid Optimized,0,3,3,1,146.53839997481555
+rectangles_03.png,rectangles,Watershed,0,6,6,1,145.95890004420653
+rectangles_03.png,rectangles,Hough,0,0,0,0,145.95890004420653
+rectangles_03.png,rectangles,Hybrid,0,6,6,1,145.95890004420653
+rectangles_03.png,rectangles,Hybrid Optimized,0,6,6,1,145.95890004420653
+rectangles_04.png,rectangles,Watershed,0,5,5,1,216.87220002058893
+rectangles_04.png,rectangles,Hough,0,0,0,0,216.87220002058893
+rectangles_04.png,rectangles,Hybrid,0,5,5,1,216.87220002058893
+rectangles_04.png,rectangles,Hybrid Optimized,0,5,5,1,216.87220002058893
+rectangles_05.png,rectangles,Watershed,0,5,5,1,145.2170999837108
+rectangles_05.png,rectangles,Hough,0,0,0,0,145.2170999837108
+rectangles_05.png,rectangles,Hybrid,0,5,5,1,145.2170999837108
+rectangles_05.png,rectangles,Hybrid Optimized,0,5,5,1,145.2170999837108
+rectangles_06.png,rectangles,Watershed,0,6,6,1,153.20739999879152
+rectangles_06.png,rectangles,Hough,0,0,0,0,153.20739999879152
+rectangles_06.png,rectangles,Hybrid,0,6,6,1,153.20739999879152
+rectangles_06.png,rectangles,Hybrid Optimized,0,6,6,1,153.20739999879152
+rectangles_07.png,rectangles,Watershed,0,5,5,1,205.74939996004105
+rectangles_07.png,rectangles,Hough,0,0,0,0,205.74939996004105
+rectangles_07.png,rectangles,Hybrid,0,5,5,1,205.74939996004105
+rectangles_07.png,rectangles,Hybrid Optimized,0,5,5,1,205.74939996004105
+rectangles_08.png,rectangles,Watershed,0,6,6,1,159.89980002632365
+rectangles_08.png,rectangles,Hough,0,0,0,0,159.89980002632365
+rectangles_08.png,rectangles,Hybrid,0,6,6,1,159.89980002632365
+rectangles_08.png,rectangles,Hybrid Optimized,0,6,6,1,159.89980002632365
+rectangles_09.png,rectangles,Watershed,0,1,1,1,195.1641999767162
+rectangles_09.png,rectangles,Hough,0,0,0,0,195.1641999767162
+rectangles_09.png,rectangles,Hybrid,0,1,1,1,195.1641999767162
+rectangles_09.png,rectangles,Hybrid Optimized,0,1,1,1,195.1641999767162
+rings_00.png,rings,Watershed,0,4,4,1,139.9544999585487
+rings_00.png,rings,Hough,0,1,1,1,139.9544999585487
+rings_00.png,rings,Hybrid,0,4,4,1,139.9544999585487
+rings_00.png,rings,Hybrid Optimized,0,4,4,1,139.9544999585487
+rings_01.png,rings,Watershed,0,3,3,1,142.23559998208657
+rings_01.png,rings,Hough,0,1,1,1,142.23559998208657
+rings_01.png,rings,Hybrid,0,3,3,1,142.23559998208657
+rings_01.png,rings,Hybrid Optimized,0,3,3,1,142.23559998208657
+rings_02.png,rings,Watershed,0,4,4,1,126.67119997786358
+rings_02.png,rings,Hough,0,2,2,1,126.67119997786358
+rings_02.png,rings,Hybrid,0,6,6,1,126.67119997786358
+rings_02.png,rings,Hybrid Optimized,0,4,4,1,126.67119997786358
+rings_03.png,rings,Watershed,0,3,3,1,134.15910000912845
+rings_03.png,rings,Hough,0,4,4,1,134.15910000912845
+rings_03.png,rings,Hybrid,0,4,4,1,134.15910000912845
+rings_03.png,rings,Hybrid Optimized,0,3,3,1,134.15910000912845
+rings_04.png,rings,Watershed,0,2,2,1,197.8992000222206
+rings_04.png,rings,Hough,0,0,0,0,197.8992000222206
+rings_04.png,rings,Hybrid,0,2,2,1,197.8992000222206
+rings_04.png,rings,Hybrid Optimized,0,2,2,1,197.8992000222206
+rings_05.png,rings,Watershed,0,1,1,1,170.50740000559017
+rings_05.png,rings,Hough,0,1,1,1,170.50740000559017
+rings_05.png,rings,Hybrid,0,2,2,1,170.50740000559017
+rings_05.png,rings,Hybrid Optimized,0,2,2,1,170.50740000559017
+rings_06.png,rings,Watershed,0,2,2,1,217.956000007689
+rings_06.png,rings,Hough,0,1,1,1,217.956000007689
+rings_06.png,rings,Hybrid,0,2,2,1,217.956000007689
+rings_06.png,rings,Hybrid Optimized,0,2,2,1,217.956000007689
+rings_07.png,rings,Watershed,0,2,2,1,190.51899999612942
+rings_07.png,rings,Hough,0,0,0,0,190.51899999612942
+rings_07.png,rings,Hybrid,0,2,2,1,190.51899999612942
+rings_07.png,rings,Hybrid Optimized,0,2,2,1,190.51899999612942
+rings_08.png,rings,Watershed,0,4,4,1,161.36830003233626
+rings_08.png,rings,Hough,0,0,0,0,161.36830003233626
+rings_08.png,rings,Hybrid,0,4,4,1,161.36830003233626
+rings_08.png,rings,Hybrid Optimized,0,4,4,1,161.36830003233626
+rings_09.png,rings,Watershed,0,4,4,1,142.76399998925626
+rings_09.png,rings,Hough,0,1,1,1,142.76399998925626
+rings_09.png,rings,Hybrid,0,4,4,1,142.76399998925626
+rings_09.png,rings,Hybrid Optimized,0,3,3,1,142.76399998925626
+texture_00.png,texture,Watershed,0,0,0,0,216.62949997698888
+texture_00.png,texture,Hough,0,0,0,0,216.62949997698888
+texture_00.png,texture,Hybrid,0,0,0,0,216.62949997698888
+texture_00.png,texture,Hybrid Optimized,0,0,0,0,216.62949997698888
+texture_01.png,texture,Watershed,0,0,0,0,182.0461000315845
+texture_01.png,texture,Hough,0,0,0,0,182.0461000315845
+texture_01.png,texture,Hybrid,0,0,0,0,182.0461000315845
+texture_01.png,texture,Hybrid Optimized,0,0,0,0,182.0461000315845
+texture_02.png,texture,Watershed,0,0,0,0,147.88810000754893
+texture_02.png,texture,Hough,0,0,0,0,147.88810000754893
+texture_02.png,texture,Hybrid,0,0,0,0,147.88810000754893
+texture_02.png,texture,Hybrid Optimized,0,0,0,0,147.88810000754893
+texture_03.png,texture,Watershed,0,2,2,1,189.09930001245812
+texture_03.png,texture,Hough,0,0,0,0,189.09930001245812
+texture_03.png,texture,Hybrid,0,2,2,1,189.09930001245812
+texture_03.png,texture,Hybrid Optimized,0,2,2,1,189.09930001245812
+texture_04.png,texture,Watershed,0,0,0,0,187.419299967587
+texture_04.png,texture,Hough,0,0,0,0,187.419299967587
+texture_04.png,texture,Hybrid,0,0,0,0,187.419299967587
+texture_04.png,texture,Hybrid Optimized,0,0,0,0,187.419299967587
+texture_05.png,texture,Watershed,0,18,18,1,242.59340000571683
+texture_05.png,texture,Hough,0,0,0,0,242.59340000571683
+texture_05.png,texture,Hybrid,0,18,18,1,242.59340000571683
+texture_05.png,texture,Hybrid Optimized,0,17,17,1,242.59340000571683
+texture_06.png,texture,Watershed,0,13,13,1,194.59250004729256
+texture_06.png,texture,Hough,0,0,0,0,194.59250004729256
+texture_06.png,texture,Hybrid,0,13,13,1,194.59250004729256
+texture_06.png,texture,Hybrid Optimized,0,9,9,1,194.59250004729256
+texture_07.png,texture,Watershed,0,0,0,0,231.87160002999008
+texture_07.png,texture,Hough,0,0,0,0,231.87160002999008
+texture_07.png,texture,Hybrid,0,0,0,0,231.87160002999008
+texture_07.png,texture,Hybrid Optimized,0,0,0,0,231.87160002999008
+texture_08.png,texture,Watershed,0,0,0,0,181.7155000171624
+texture_08.png,texture,Hough,0,0,0,0,181.7155000171624
+texture_08.png,texture,Hybrid,0,0,0,0,181.7155000171624
+texture_08.png,texture,Hybrid Optimized,0,0,0,0,181.7155000171624
+texture_09.png,texture,Watershed,0,0,0,0,139.5255000097677
+texture_09.png,texture,Hough,0,0,0,0,139.5255000097677
+texture_09.png,texture,Hybrid,0,0,0,0,139.5255000097677
+texture_09.png,texture,Hybrid Optimized,0,0,0,0,139.5255000097677
+uniform_00.png,uniform,Watershed,0,0,0,0,106.28860001452267
+uniform_00.png,uniform,Hough,0,0,0,0,106.28860001452267
+uniform_00.png,uniform,Hybrid,0,0,0,0,106.28860001452267
+uniform_00.png,uniform,Hybrid Optimized,0,0,0,0,106.28860001452267
+uniform_01.png,uniform,Watershed,0,0,0,0,123.4748000279069
+uniform_01.png,uniform,Hough,0,0,0,0,123.4748000279069
+uniform_01.png,uniform,Hybrid,0,0,0,0,123.4748000279069
+uniform_01.png,uniform,Hybrid Optimized,0,0,0,0,123.4748000279069
+uniform_02.png,uniform,Watershed,0,0,0,0,121.61050003487617
+uniform_02.png,uniform,Hough,0,0,0,0,121.61050003487617
+uniform_02.png,uniform,Hybrid,0,0,0,0,121.61050003487617
+uniform_02.png,uniform,Hybrid Optimized,0,0,0,0,121.61050003487617
+uniform_03.png,uniform,Watershed,0,0,0,0,118.90260002110153
+uniform_03.png,uniform,Hough,0,0,0,0,118.90260002110153
+uniform_03.png,uniform,Hybrid,0,0,0,0,118.90260002110153
+uniform_03.png,uniform,Hybrid Optimized,0,0,0,0,118.90260002110153
+uniform_04.png,uniform,Watershed,0,0,0,0,163.88170002028346
+uniform_04.png,uniform,Hough,0,0,0,0,163.88170002028346
+uniform_04.png,uniform,Hybrid,0,0,0,0,163.88170002028346
+uniform_04.png,uniform,Hybrid Optimized,0,0,0,0,163.88170002028346
+uniform_05.png,uniform,Watershed,0,0,0,0,106.1286999611184
+uniform_05.png,uniform,Hough,0,0,0,0,106.1286999611184
+uniform_05.png,uniform,Hybrid,0,0,0,0,106.1286999611184
+uniform_05.png,uniform,Hybrid Optimized,0,0,0,0,106.1286999611184
+uniform_06.png,uniform,Watershed,0,0,0,0,128.82949999766424
+uniform_06.png,uniform,Hough,0,0,0,0,128.82949999766424
+uniform_06.png,uniform,Hybrid,0,0,0,0,128.82949999766424
+uniform_06.png,uniform,Hybrid Optimized,0,0,0,0,128.82949999766424
+uniform_07.png,uniform,Watershed,0,0,0,0,110.58749997755513
+uniform_07.png,uniform,Hough,0,0,0,0,110.58749997755513
+uniform_07.png,uniform,Hybrid,0,0,0,0,110.58749997755513
+uniform_07.png,uniform,Hybrid Optimized,0,0,0,0,110.58749997755513
+uniform_08.png,uniform,Watershed,0,0,0,0,138.80919996881858
+uniform_08.png,uniform,Hough,0,0,0,0,138.80919996881858
+uniform_08.png,uniform,Hybrid,0,0,0,0,138.80919996881858
+uniform_08.png,uniform,Hybrid Optimized,0,0,0,0,138.80919996881858
+uniform_09.png,uniform,Watershed,0,0,0,0,90.81300004618242
+uniform_09.png,uniform,Hough,0,0,0,0,90.81300004618242
+uniform_09.png,uniform,Hybrid,0,0,0,0,90.81300004618242
+uniform_09.png,uniform,Hybrid Optimized,0,0,0,0,90.81300004618242

@@ -1,0 +1,25 @@
+Category,Method,Total_FP,False_alarm_rate
+circles,Hough,13,1.0
+circles,Hybrid,41,1.0
+circles,Hybrid Optimized,37,1.0
+circles,Watershed,39,1.0
+noise,Hough,0,0.0
+noise,Hybrid,3,0.2
+noise,Hybrid Optimized,3,0.2
+noise,Watershed,3,0.2
+rectangles,Hough,0,0.0
+rectangles,Hybrid,42,1.0
+rectangles,Hybrid Optimized,42,1.0
+rectangles,Watershed,42,1.0
+rings,Hough,11,0.7
+rings,Hybrid,33,1.0
+rings,Hybrid Optimized,29,1.0
+rings,Watershed,29,1.0
+texture,Hough,0,0.0
+texture,Hybrid,33,0.3
+texture,Hybrid Optimized,28,0.3
+texture,Watershed,33,0.3
+uniform,Hough,0,0.0
+uniform,Hybrid,0,0.0
+uniform,Hybrid Optimized,0,0.0
+uniform,Watershed,0,0.0
